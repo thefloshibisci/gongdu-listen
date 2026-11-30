@@ -1,0 +1,2 @@
+# Keep the public source tree text based and avoid platform-specific line endings.
+* text=auto eol=lf

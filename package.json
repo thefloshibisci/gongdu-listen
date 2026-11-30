@@ -1,0 +1,12 @@
+{
+  "name": "orangechat-gongdu-listen",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Gongdu listen service adapter using one-earbud",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test"
+  }
+}
